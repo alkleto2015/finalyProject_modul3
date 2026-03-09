@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-image: url("img1/sky1-3.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: yellow;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Пульсація заголовка */
+        @keyframes pulseText {
+            0% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff; }
+            50% { text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff, 0 0 60px #0088ff; }
+            100% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff; }
+        }
+
+        h1 {
+            font-size: 70px;
+            animation: pulseText 2s infinite;
+        }
+
+        h2 {
+            font-size: 40px;
+            animation: pulseText 2s infinite;
+        }
+
+        h3 {
+            font-size: 32px; /* прежний размер */
+            animation: pulseText 2s infinite;
+        }
+
+
+        /* Кнопка */
+        .button {
+            display: inline-block;
+            margin: 20px;
+            padding: 18px 50px;
+            font-size: 26px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #00ffff;
+            border: 2px solid #00ffff;
+            border-radius: 30px;
+            background: rgba(0,0,0,0.4);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 10px #00ffff,
+                        0 0 20px #0088ff,
+                        inset 0 0 15px #00ffff;
+            transition: all 0.3s ease;
+
+            animation: pulseButton 2s infinite alternate;
+        }
+
+        /* Пульсація свічения кнопки */
+        @keyframes pulseButton {
+            0% {
+                box-shadow: 0 0 10px #00ffff,
+                            0 0 20px #0088ff,
+                            inset 0 0 15px #00ffff;
+            }
+            50% {
+                box-shadow: 0 0 20px #00ffff,
+                            0 0 40px #0088ff,
+                            inset 0 0 30px #00ffff;
+            }
+            100% {
+                box-shadow: 0 0 10px #00ffff,
+                            0 0 20px #0088ff,
+                            inset 0 0 15px #00ffff;
+            }
+        }
+
+        /* Еффект при наведенні на кнопку */
+        .button:hover {
+            transform: scale(1.15);
+            color: yellow;
+            box-shadow: 0 0 30px #00ffff,
+                        0 0 60px #0088ff,
+                        0 0 80px #ffff00;
+        }
+
+        .button:active {
+            transform: scale(0.95);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1 class="glow">Це головна сторінка квестУ</h1>
+<h2 class="glow">якщо бажаєте пройти цей квест,</h2>
+<h3 class="glow">перейдіть за цим посиланням</h3>
+
+<p><a href="/finalyProject_modul3/index.jsp" class="button">Розпочати квест</a></p>
+
+</body>
+</html>
+
